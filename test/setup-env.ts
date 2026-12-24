@@ -1,0 +1,16 @@
+process.env.NODE_ENV = 'test';
+process.env.PORT = '31012';
+process.env.DATABASE_URL =
+  'postgresql://day12:day12_dev_only@localhost:55442/day12_redis?schema=public';
+process.env.JWT_ACCESS_SECRET = 'test-access-secret-that-is-long-enough-123456';
+process.env.JWT_REFRESH_SECRET = 'test-refresh-secret-that-is-different-123456';
+process.env.JWT_ACCESS_TTL = '15m';
+process.env.JWT_REFRESH_TTL = '7d';
+process.env.CORS_ORIGINS = 'http://localhost:31012';
+process.env.REFRESH_COOKIE_SECURE = 'false';
+process.env.REFRESH_COOKIE_SAME_SITE = 'strict';
+process.env.REDIS_HOST = '127.0.0.1';
+process.env.REDIS_PORT = '56382';
+process.env.CACHE_TTL_SECONDS = '300';
+process.env.QUEUE_ATTEMPTS = '5';
+process.env.QUEUE_BACKOFF_MS = '100';
